@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Multiplayer | YN TECH</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Figtree:wght@400;700&display=swap"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="responsive.css"></head><body>
+<nav><a href="index.html"><b>YN TECH</b></a><span><a href="play.html">Games</a> <a href="lobby.html">Multiplayer</a></span></nav>
+<main><p id="msg" role="status">Connecting…</p>
+<section class="card" id="entry"><h2>Play with friends</h2><input id="name" maxlength="16" placeholder="Your nickname"><button class="btn gold" id="create" disabled>Create room</button><hr><input id="code" maxlength="6" placeholder="Room code"><button class="btn" id="join" disabled>Join room</button></section>
+<section class="card" id="room" hidden><h2>Room <span id="roomCode"></span></h2><button class="btn" id="invite">Copy invite link</button><ul id="players"></ul><button class="btn" id="ready">Ready</button> <button class="btn gold" id="start" hidden>Start Tap Race</button><p id="timer"></p><button id="hit" class="btn gold big" hidden>TAP!</button></section></main>
+<script type="module" src="room.js"></script></body></html>

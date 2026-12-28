@@ -1,0 +1,2 @@
+import {db,ref,query,orderByChild,limitToLast,onValue} from './firebase.js';
+export function showTop(list){onValue(query(ref(db,'leaderboard'),orderByChild('points'),limitToLast(10)),s=>{const r=[];s.forEach(c=>{r.unshift(c.val())});list.replaceChildren(...(r.length?r.map(p=>`${p.name}: ${p.points}`):['No ranked scores yet.']).map(t=>Object.assign(document.createElement('li'),{textContent:t})))},()=>list.textContent='Could not load the leaderboard.')}

@@ -1,0 +1,21 @@
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:radial-gradient(circle at 50% 0,#35135f,#0a0412 65%) fixed #0a0412;color:#f4eeff;font:16px/1.5 Figtree,system-ui,sans-serif;text-align:center}
+h1,h2,h3,nav b,#loader,#count{font-family:Unbounded,sans-serif}
+h1{font-size:clamp(2rem,9vw,5rem);margin:.5em 0 0;color:#ffd35a;text-shadow:0 0 24px #a855f7}
+a{color:#5ee7ff}nav{display:flex;justify-content:space-between;padding:16px}
+main{position:relative;max-width:900px;margin:auto;padding:16px}
+#sky{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+#count{font-size:clamp(1.2rem,5vw,2.4rem);color:#5ee7ff;margin:20px}
+.btn{display:inline-block;margin:6px;padding:12px 24px;border:2px solid #a855f7;border-radius:40px;background:#1c0b33;color:#fff;font:700 1rem Figtree,sans-serif;text-decoration:none;cursor:pointer;transition:.2s}
+.btn:hover,.btn:focus-visible{transform:translateY(-3px);box-shadow:0 0 22px #a855f7}.btn:disabled{opacity:.5}
+.gold{background:#ffd35a;border-color:#ffd35a;color:#1c0b33}
+.grid{display:grid;gap:16px}.card{display:block;margin:16px 0;padding:20px;border:1px solid #5ee7ff66;border-radius:18px;background:#160a29e6;color:#fff;text-decoration:none;box-shadow:0 0 18px #5ee7ff22}
+a.card:hover{box-shadow:0 0 28px #5ee7ff88}
+input{width:100%;max-width:280px;padding:12px;margin:6px;border-radius:10px;border:1px solid #a855f7;background:#0a0412;color:#fff;font-size:1rem}
+ol,ul{list-style-position:inside;padding:0}
+#arena{position:relative;height:260px}#target{position:absolute;width:64px;height:64px;border-radius:50%;border:0;background:#5ee7ff;font-size:2rem;touch-action:manipulation}
+#wheel{width:220px;height:220px;margin:auto;border-radius:50%;border:6px solid #ffd35a;background:conic-gradient(#7c3aed 0 60deg,#0891b2 0 120deg,#b45309 0 180deg,#be185d 0 240deg,#1d4ed8 0 300deg,#15803d 0);transition:transform 3s cubic-bezier(.15,.7,.1,1)}
+.big{width:100%;padding:48px;touch-action:manipulation}
+#loader{position:fixed;inset:0;z-index:9;display:grid;place-items:center;background:#0a0412;color:#ffd35a;font-size:3rem;animation:out .5s 1s forwards}
+@keyframes out{to{opacity:0;visibility:hidden}}
+@media(prefers-reduced-motion:reduce){#sky{display:none}*{transition:none!important}}

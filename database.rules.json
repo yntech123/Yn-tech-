@@ -1,0 +1,11 @@
+{"rules":{
+ "leaderboard":{".read":true,".write":false,".indexOn":["points"]},
+ "presence":{".read":true,"$uid":{".write":"auth.uid === $uid"}},
+ "rooms":{"$code":{".read":"auth != null",".write":"auth != null && !data.exists() && newData.child('host').val() === auth.uid",
+  "status":{".write":"root.child('rooms/'+$code+'/host').val() === auth.uid",".validate":"newData.val() === 'waiting' || newData.val() === 'playing'"},
+  "startAt":{".write":"root.child('rooms/'+$code+'/host').val() === auth.uid",".validate":"newData.val() === now"},
+  "players":{"$uid":{".write":"auth.uid === $uid && (data.exists() || root.child('rooms/'+$code+'/status').val() === 'waiting')",
+   ".validate":"newData.hasChildren(['name','ready','online','score'])",
+   "name":{".validate":"newData.isString() && newData.val().length <= 16"},
+   "score":{".validate":"newData.isNumber() && newData.val() >= 0 && newData.val() <= 200"}}}}}
+}}
